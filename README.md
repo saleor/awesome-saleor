@@ -85,6 +85,7 @@ Here is the list of both official and community-built Saleor apps:
   Creates a `sitemap.txt` file using simple templating.
   
 - **[Simple Payment Gateway](https://github.com/djkato/saleor-apps-rs/tree/master/simple-payment-gateway)**  
+- [OxPay Saleor App](https://github.com/Oxchanger/oxpay-saleor) - Open-source FastAPI/GraphQL crypto payment app supporting USDT, USDC, TON, SOL & BTC (Non-Custodial & Custodial, 0.5% flat fee).
   A payment gateway for methods that don't require validation (e.g., cash, COD, bank transfer).
 
 ## AI
